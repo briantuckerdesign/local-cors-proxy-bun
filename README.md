@@ -1,5 +1,7 @@
 # local-cors-proxy-bun
 
+[![npm version](https://img.shields.io/npm/v/plain-toast.svg)](https://www.npmjs.com/package/local-cors-proxy-bun)
+
 A Bun CORS proxy for local development.
 
 ## Install
